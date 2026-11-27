@@ -61,7 +61,7 @@ The cut-off moved to 6, which is exactly "broken + one area + a business". Run 1
 **What still misses** on held-out data: new wordings ("counted twice", "not being recorded",
 "don't appear"), a post in Spanish, and consent problems described as compliance ("cookie set
 before consent"). A phrase list won't keep up with that. The next step would be a small model as a
-second stage, run only on the ~30% of threads the rules already surface at ≥ 3 (100% recall on
+second stage, run only on the half of threads the rules already surface at ≥ 3 (100% recall on
 the development set, 90% held out), so it costs a few calls a day instead of hundreds.
 
 **Sources.** Reddit now answers anonymous clients with 404 and 429 for these feeds, so it is
