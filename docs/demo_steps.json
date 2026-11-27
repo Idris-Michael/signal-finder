@@ -1,0 +1,8 @@
+[
+ {
+  "cmd": "signal-finder run --days 7",
+  "out": "shopify-community: 14 threads\nwordpress.org: 14 threads\nhackernews: 36 threads\nstackoverflow: 0 threads\nreddit: FAILED (HTTPError: HTTP Error 429: Too Many Requests)\n 8/10  [GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Purchase event missing after PayPal payments\n       tracking broken, GTM + Conversion tracking, live business, recent\n       https://wordpress.org/support/topic/purchase-event-missing-after-paypal-payments/\n 7/10  [Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit warning cleared, but GA4 records no events since 19 Nov\n       tracking broken, GA4 + GTM + Consent Mode, recent\n       https://wordpress.org/support/topic/site-kit-warning-cleared-but-ga4-records-no-events-since-19-nov/\n 6/10  Marketing for shopify apps\n       GA4, wants paid help, live business, recent\n       https://community.shopify.com/t/marketing-for-shopify-apps/723580\n 6/10  [Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit Analytics: Insufficient Permissions Despite Admin Access\n       tracking broken, GA4 + GTM\n       https://wordpress.org/support/topic/site-kit-analytics-insufficient-permissions-despite-admin-access/\n 6/10  [Meta for WooCommerce] Purchase event not sent for Stripe-paid orders (only $0 orders tracked) – v3.7.9\n       tracking broken, Conversion tracking, live business\n       https://wordpress.org/support/topic/purchase-event-not-sent-for-stripe-paid-orders-only-0-orders-tracked-v3-7-9/\n\n5 lead(s)",
+  "lineMs": 70,
+  "pause": 5500
+ }
+]

@@ -1,0 +1,1474 @@
+{
+  "set": "dev",
+  "threads": 121,
+  "leads": 27,
+  "snapshot_at": "2026-11-27T15:53:34+00:00",
+  "score_ms_total": 71.09,
+  "model_calls": 0,
+  "keyword_alert": {
+    "flagged": 63,
+    "tp": 27,
+    "fp": 36,
+    "fn": 0,
+    "precision": 0.429,
+    "recall": 1.0
+  },
+  "rule_score_by_cutoff": {
+    "3": {
+      "flagged": 56,
+      "tp": 27,
+      "fp": 29,
+      "fn": 0,
+      "precision": 0.482,
+      "recall": 1.0
+    },
+    "4": {
+      "flagged": 38,
+      "tp": 24,
+      "fp": 14,
+      "fn": 3,
+      "precision": 0.632,
+      "recall": 0.889
+    },
+    "5": {
+      "flagged": 28,
+      "tp": 19,
+      "fp": 9,
+      "fn": 8,
+      "precision": 0.679,
+      "recall": 0.704
+    },
+    "6": {
+      "flagged": 23,
+      "tp": 18,
+      "fp": 5,
+      "fn": 9,
+      "precision": 0.783,
+      "recall": 0.667
+    },
+    "7": {
+      "flagged": 11,
+      "tp": 10,
+      "fp": 1,
+      "fn": 17,
+      "precision": 0.909,
+      "recall": 0.37
+    },
+    "8": {
+      "flagged": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 26,
+      "precision": 1.0,
+      "recall": 0.037
+    },
+    "9": {
+      "flagged": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 27,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "10": {
+      "flagged": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 27,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  },
+  "per_thread": [
+    {
+      "sid": 0,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50666520",
+      "title": "Sheetlytic – Take a photo of sheet music and hear it play",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 1,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50438889",
+      "title": "Show HN: You can now train your own LLMs with less memory, on your consumer GPUs",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 2,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50280505",
+      "title": "Ask HN: Advise on monetization model for my freemium app wanted",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 3,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50467717",
+      "title": "Tell HN: I'm working on original approaches to tag-based file organization",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "wants paid help",
+        "live business"
+      ]
+    },
+    {
+      "sid": 4,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50667949",
+      "title": "Did Turing Stand on Gödel's Shoulders? [pdf]",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 5,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50667742",
+      "title": "Ask HN: Will GPTs Get Stupider?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 6,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50666828",
+      "title": "How much context 125,925 Claude Code plugins declare at session start",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 7,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50666506",
+      "title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 8,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50665796",
+      "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 9,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50664473",
+      "title": "Show HN: Blur – a Mac app that hides secrets during screen sharing",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 10,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50663183",
+      "title": "Engineers turn to tech to squeeze more out of constrained electricity grids",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 11,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50660837",
+      "title": "Show HN: Kaju – Annotate, comment and collaborate with Claude Code",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 12,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50659354",
+      "title": "Show HN: Play with VST/CLAP instruments and effects in the browser",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 13,
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50657900",
+      "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 14,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/marketing-for-shopify-apps/723580",
+      "title": "Marketing for shopify apps",
+      "label": "not",
+      "score": 6,
+      "reasons": [
+        "GA4",
+        "wants paid help",
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 15,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/chatgpt-can-now-check-out-your-products-for-shoppers-and-its-on-by-default-for-many-stores/722140",
+      "title": "ChatGPT can now check out your products for shoppers, and it's on by default for many stores",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "recent"
+      ]
+    },
+    {
+      "sid": 16,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/black-friday-tracking-check-a-20-minute-test-to-do-before-friday/721916",
+      "title": "Black Friday tracking check: a 20-minute test to do before Friday",
+      "label": "not",
+      "score": 5,
+      "reasons": [
+        "tracking broken",
+        "GA4"
+      ]
+    },
+    {
+      "sid": 17,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/offer-magistry-one-place-where-agents-run-your-ads-merchant-center-feed-catalog-and-support-inbox-free-plan/723512",
+      "title": "[Offer] Magistry: one place where agents run your ads, Merchant Center feed, catalog and support inbox (free plan)",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "recent"
+      ]
+    },
+    {
+      "sid": 18,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/google-ads-conversion-tracking-issue/713556",
+      "title": "Google ads conversion tracking issue",
+      "label": "lead",
+      "score": 3,
+      "reasons": [
+        "GA4 + GTM + Conversion tracking"
+      ]
+    },
+    {
+      "sid": 19,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/google-ads-purchase-tracking-help-needed-100-budget/708798",
+      "title": "Google Ads purchase-tracking help needed, $100 budget",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "GA4 + GTM",
+        "wants paid help",
+        "live business"
+      ]
+    },
+    {
+      "sid": 20,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/i-am-looking-for-a-app-that-can-enhance-my-ai-visiblity-and-tracker-ai-traffic-sources/708113",
+      "title": "I am looking for a app that can enhance my AI visiblity and tracker AI traffic sources",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GA4"
+      ]
+    },
+    {
+      "sid": 21,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/social-cookware-site-needs-feedback-on-webpage/720710",
+      "title": "Social cookware site, needs feedback on webpage",
+      "label": "not",
+      "score": 5,
+      "reasons": [
+        "tracking broken",
+        "GA4"
+      ]
+    },
+    {
+      "sid": 22,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/what-do-you-put-in-your-homepage-hero-section/717596",
+      "title": "What do you put in your homepage hero section?",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GA4"
+      ]
+    },
+    {
+      "sid": 23,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/free-tool-see-which-pixel-events-your-store-really-sends-meta-tiktok-ga4-google-ads/719701",
+      "title": "Free tool: see which pixel events your store really sends (Meta, TikTok, GA4, Google Ads)",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 24,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/pagespeed-keeps-blaming-google-tag-manager-so-i-looked-at-11k-shopify-stores-running-both-gtm-and-gtag-js-is-where-it-gets-heavy/710694",
+      "title": "PageSpeed keeps blaming Google Tag Manager, so I looked at ~11k Shopify stores. Running both GTM and gtag.js is where it gets heavy",
+      "label": "not",
+      "score": 4,
+      "reasons": [
+        "GA4 + GTM",
+        "live business"
+      ]
+    },
+    {
+      "sid": 25,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/the-app-recommendations-in-sidekick-create-an-unfair-competitive-environment-among-apps/714121",
+      "title": "The app recommendations in Sidekick create an unfair competitive environment among apps",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 26,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/feature-request-count-orders-as-sales-only-when-theyre-paid-in-analytics-and-for-external-tools/710695",
+      "title": "[Feature request] Count orders as sales only when they're paid, in Analytics and for external tools",
+      "label": "lead",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 27,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/google-organic-traffic-dropped-37-in-october-other-established-shopify-retailers-seeing-this/707409",
+      "title": "Google Organic Traffic Dropped 37% in October — Other Established Shopify Retailers Seeing This?",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 28,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/ai-customer-support-vs-ai-sales-assistance-are-we-measuring-the-wrong-things/723611",
+      "title": "AI Customer Support vs. AI Sales Assistance: Are We Measuring the Wrong Things?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 29,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/discounthub-12-smart-discount-types-for-shopify-bogo-bundles-rounding-pricing-wholesale-more/722863",
+      "title": "DiscountHub – 12+ Smart Discount Types for Shopify 🚀 | BOGO, Bundles, Rounding Pricing, Wholesale & More",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 30,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/how-do-you-set-up-filters-on-bigger-collections/722709",
+      "title": "How do you set up filters on bigger collections?",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 31,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/garment-measurements-or-body-measurements-on-a-size-chart-most-stores-mix-them-up/709924",
+      "title": "Garment measurements or body measurements on a size chart? Most stores mix them up",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 32,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/unrecognized-ad-id-campaign-id-in-order-landing-site-possible-cross-store-ad-tracking-contamination/717300",
+      "title": "Unrecognized ad_id / campaign_id in order landing_site — possible cross-store ad tracking contamination?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 33,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/in-need-of-understanding-where-the-friction-points-are/720792",
+      "title": "In need of understanding where the friction points are",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 34,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/looking-for-a-few-shopify-merchants-to-try-syncbeacon-freemium/721445",
+      "title": "Looking for a few Shopify merchants to try SyncBeacon Freemium",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 35,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/new-pet-store-3-products-would-love-honest-feedback-on-trust-and-product-pages/721412",
+      "title": "New pet store (3 products) - would love honest feedback on trust and product pages",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 36,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/acebook-instagram-app-missing-standard-enhanced-maximum-data-sharing-options-only-connect-a-dataset/718312",
+      "title": "Acebook & Instagram app missing Standard / Enhanced / Maximum data-sharing options — only “Connect a dataset”",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 37,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/offer-i-built-a-shopify-app-that-shows-why-visitors-leave-without-buying/720208",
+      "title": "Offer: I built a Shopify app that shows why visitors leave without buying",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 38,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/robotic-pool-cleaner-for-a-pool-shop-on-shopify-worth-it/716576",
+      "title": "Robotic pool cleaner for a pool shop on Shopify — worth it?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 39,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/cheap-traffic/717130",
+      "title": "Cheap Traffic",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 40,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/getting-clicks-traffic-but-0-add-to-carts-idk-what-am-i-missing/709869",
+      "title": "Getting clicks/traffic but 0 add-to-carts idk what am I missing",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 41,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/before-bfcm-a-10-minute-check-for-leftover-app-code-in-your-theme/716622",
+      "title": "Before BFCM: a 10-minute check for leftover app code in your theme",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 42,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/how-id-split-a-shopify-stores-google-ads-brand-search-shopping-pmax-disclosure-im-from-adeptads/715711",
+      "title": "How I'd split a Shopify store's Google Ads: Brand Search, Shopping, PMax (disclosure: I'm from AdeptAds)",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 43,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/cant-create-shippig-labels/714085",
+      "title": "Can't create shippig labels",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 44,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/need-feedback-75-add-to-carts-but-0-sales-what-stops-first-time-visitors-from-buying/714048",
+      "title": "Need feedback: 75 add-to-carts but 0 sales – what stops first-time visitors from buying?",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 45,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/meta-vs-shopify-purchases-a-30-day-check-that-tells-you-which-kind-of-gap-you-have/705757",
+      "title": "Meta vs Shopify purchases: a 30-day check that tells you which kind of gap you have",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 46,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/do-storefront-redirects-have-any-impact-on-seo-geo/717537",
+      "title": "Do storefront redirects have any impact on SEO/GEO?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 47,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/shopify-issue-0-atc-website-not-working-right/718929",
+      "title": "Shopify issue 0 atc website not working right",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "Consent Mode + Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 48,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/does-our-bookstore-make-a-strong-first-impression/711195",
+      "title": "Does our bookstore make a strong first impression?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 49,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/pet-store-making-sales-but-losing-money-on-meta-ads-need-honest-advice/716577",
+      "title": "Pet Store Making Sales but Losing Money on Meta Ads — Need Honest Advice",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 50,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/bot-attach-on-abandoned-checkout/714929",
+      "title": "Bot attach on abandoned checkout",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 51,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/new-japanese-streetwear-store-getting-traffic-but-no-sales-need-honest-feedback/707167",
+      "title": "New Japanese Streetwear Store Getting Traffic but No Sales — Need Honest Feedback",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 52,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/meta-health-wellness-restriction-on-shopify-clothing-store-3-datasets-restricted-reviews-rejected-anyone-actually-solved-this/707059",
+      "title": "Meta Health & Wellness Restriction on Shopify Clothing Store — 3 Datasets Restricted, Reviews Rejected. Anyone Actually Solved This?",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 53,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/shopify-whatsapp-integration-a-merchants-guide-to-marketing-automation-and-avoiding-bans/721451",
+      "title": "Shopify WhatsApp Integration: A Merchant's Guide to Marketing, Automation and Avoiding Bans",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 54,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/warning-an-8-year-old-theme-nearly-cost-me-my-store/719053",
+      "title": "WARNING: An 8-Year-Old Theme Nearly Cost Me My Store",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 55,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/your-wholesale-buyer-ordered-24-shirts-in-10-sizes-and-colors-and-got-no-tier-discount-here-is-how-to-set-tiers-that-actually-pay/715614",
+      "title": "Your wholesale buyer ordered 24 shirts in 10 sizes and colors and got no tier discount. Here is how to set tiers that actually pay",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 56,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/post-black-friday-return-and-refund-abuse-what-to-check-before-you-approve/715947",
+      "title": "Post-Black Friday return and refund abuse: what to check before you approve",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 57,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/help-plz/713114",
+      "title": "Help plz",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 58,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/feature-request-product-specific-customer-tax-exemptions-for-accurate-wholesale-and-retail-checkout/706515",
+      "title": "Feature request: Product-specific customer tax exemptions for accurate wholesale and retail checkout",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 59,
+      "source": "shopify-community",
+      "url": "https://community.shopify.com/t/looking-for-10-shopify-stores-running-meta-google-or-tiktok-ads-free-check-of-whether-your-ads-report-your-real-sales/705759",
+      "title": "Looking for 10 Shopify stores running Meta, Google or TikTok ads: free check of whether your ads report your real sales",
+      "label": "not",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 60,
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80015239/ga4-generate-lead-event-fires-twice-per-contact-form-7-submission-via-google-tag",
+      "title": "GA4 generate_lead event fires twice per Contact Form 7 submission via Google Tag Manager",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "GA4 + GTM"
+      ]
+    },
+    {
+      "sid": 61,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-event-missing-after-paypal-payments/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Purchase event missing after PayPal payments",
+      "label": "lead",
+      "score": 8,
+      "reasons": [
+        "tracking broken",
+        "GTM + Conversion tracking",
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 62,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-tracking-regression-for-stripe-card-orders-after-upgrading-to-2-x/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Purchase tracking regression for Stripe (card) orders after upgrading to 2.x",
+      "label": "lead",
+      "score": 4,
+      "reasons": [
+        "GA4 + GTM + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 63,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/deactivation-or-update-break-site/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] deactivation or update break site",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GTM"
+      ]
+    },
+    {
+      "sid": 64,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/v2-1-0-causes-errors/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] v2.1.0 causes errors",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GTM"
+      ]
+    },
+    {
+      "sid": 65,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-event-doesnt-show-up-after-update/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Purchase event doesn’t show up after update?",
+      "label": "lead",
+      "score": 4,
+      "reasons": [
+        "GTM + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 66,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/gtm4wp-2-xxx-breaks-woocommerce-checkout-block-login-detection/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] GTM4WP 2.xxx breaks WooCommerce Checkout Block login detection",
+      "label": "not",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "GTM",
+        "live business"
+      ]
+    },
+    {
+      "sid": 67,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/title-gtm4wp-settings-fail-to-initialize-for-custom-capability-users-2-0-6/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] GTM4WP settings fail to initialize for custom capability users (2.0.6)",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GTM"
+      ]
+    },
+    {
+      "sid": 68,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/conflicts-with-abandonded-cart-pro/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Conflicts with Abandonded Cart Pro",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GTM",
+        "live business"
+      ]
+    },
+    {
+      "sid": 69,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/google-ads-dynamic-remarketing/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Google Ads Dynamic Remarketing",
+      "label": "lead",
+      "score": 4,
+      "reasons": [
+        "GA4 + GTM",
+        "live business"
+      ]
+    },
+    {
+      "sid": 70,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/console-errors-datalayer-is-not-defined-after-2-0-3-update/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Console errors (dataLayer is not defined) after 2.0.3 update",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GTM",
+        "live business"
+      ]
+    },
+    {
+      "sid": 71,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/file-downloads-4/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] File Downloads",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4 + GTM"
+      ]
+    },
+    {
+      "sid": 72,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/google-not-reporting-all-sales/",
+      "title": "[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Google not reporting all sales",
+      "label": "lead",
+      "score": 5,
+      "reasons": [
+        "tracking broken",
+        "GTM"
+      ]
+    },
+    {
+      "sid": 73,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/wc_facebook_regenerate_feed-times-out-on-every-run-maximum-execution-time-of-30/",
+      "title": "[Meta for WooCommerce] wc_facebook_regenerate_feed times out on every run (Maximum execution time of 30",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 74,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/can-the-plugin-be-used-by-editors-or-shop-managers/",
+      "title": "[Meta for WooCommerce] Can the plugin be used by Editors or Shop Managers?",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 75,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/_fbp-cookie-gets-an-invalid-domain-example-com-wp-when-wordpress-is-in-a-subdi/",
+      "title": "[Meta for WooCommerce] _fbp cookie gets an invalid Domain (example.com/wp) when WordPress is in a subdi",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 76,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/meta-for-woocommerce-business-asset-selection-fails-with-graphql-http-500/",
+      "title": "[Meta for WooCommerce] Meta for WooCommerce – Business asset selection fails with GraphQL HTTP 500",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 77,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-event-not-sent-for-stripe-paid-orders-only-0-orders-tracked-v3-7-9/",
+      "title": "[Meta for WooCommerce] Purchase event not sent for Stripe-paid orders (only $0 orders tracked) – v3.7.9",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 78,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/shipping-profile-locked-in-commerce-manager-after-removing-woocommerce-by-meta-i/",
+      "title": "[Meta for WooCommerce] Shipping profile locked in Commerce Manager after removing WooCommerce By Meta i",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 79,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/meta-for-woocommerce-3-7-9-india-missing-in-setup-and-access-token-no/",
+      "title": "[Meta for WooCommerce] Meta for WooCommerce 3.7.9 – India missing in setup and access token no",
+      "label": "not",
+      "score": 4,
+      "reasons": [
+        "tracking broken",
+        "live business"
+      ]
+    },
+    {
+      "sid": 80,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/meta-for-woocommerce-3-7-8-missing-api-access-token-preventing-conversions-api/",
+      "title": "[Meta for WooCommerce] Meta for WooCommerce 3.7.8 – Missing API Access Token Preventing Conversions API",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 81,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/product-videos/",
+      "title": "[Meta for WooCommerce] Product videos",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 82,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/product-synchronization-and-instagram-shop-visibility-issues/",
+      "title": "[Meta for WooCommerce] Product synchronization and Instagram Shop visibility issues",
+      "label": "not",
+      "score": 4,
+      "reasons": [
+        "tracking broken",
+        "live business"
+      ]
+    },
+    {
+      "sid": 83,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/wp-rocket-full-page-cache-causes-meta-for-woocommerce-to-reuse-the-same-event-id/",
+      "title": "[Meta for WooCommerce] WP Rocket full-page cache causes Meta for WooCommerce to reuse the same event ID",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "Consent Mode + Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 84,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/server-side-events-not-held-until-consent-with-complianz-signals-state-cookie/",
+      "title": "[Meta for WooCommerce] Server-side events not held until consent with Complianz – signals state cookie",
+      "label": "lead",
+      "score": 3,
+      "reasons": [
+        "Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 85,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/my-dashboard-keeps-showing-data-loading-failed/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] My Dashboard keeps showing Data Loading failed",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "recent"
+      ]
+    },
+    {
+      "sid": 86,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/adsense-cant-connect/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Adsense cant connect",
+      "label": "not",
+      "score": 5,
+      "reasons": [
+        "tracking broken",
+        "live business",
+        "recent"
+      ]
+    },
+    {
+      "sid": 87,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/site-kit-warning-cleared-but-ga4-records-no-events-since-19-nov/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit warning cleared, but GA4 records no events since 19 Nov",
+      "label": "not",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "GA4 + GTM + Consent Mode",
+        "recent"
+      ]
+    },
+    {
+      "sid": 88,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/site-kit-connection-fails-after-migration-site-url-already-exists/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit connection fails after migration: site URL already exists",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GA4"
+      ]
+    },
+    {
+      "sid": 89,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/google-analytics-no-registra-visitas-aunque-site-kit-esta-conectado/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Google Analytics no registra visitas aunque Site Kit está conectado",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GA4"
+      ]
+    },
+    {
+      "sid": 90,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/fatal-error-5004/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] fatal error",
+      "label": "not",
+      "score": 1,
+      "reasons": [
+        "live business"
+      ]
+    },
+    {
+      "sid": 91,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%84%d8%a7%d9%8a%d8%aa%d9%85-%d8%aa%d9%81%d8%b9%d9%8a%d9%84-%d8%a7%d8%af%d8%b3%d9%86%d8%b3-%d9%81%d9%8a-sitekit/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] لماذا لايتم تفعيل ادسنس في sitekit",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 92,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/site-kit-analytics-insufficient-permissions-despite-admin-access/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit Analytics: Insufficient Permissions Despite Admin Access",
+      "label": "not",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "GA4 + GTM"
+      ]
+    },
+    {
+      "sid": 93,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/nline-script-contains-s-triggering-modsecurity-403-for-logged-in-admins/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] nline script contains “<%s”, triggering ModSecurity 403 for logged-in admins",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GA4"
+      ]
+    },
+    {
+      "sid": 94,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/site-kit-cannot-find-my-existing-google-tag-manager-container/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit cannot find my existing Google Tag Manager container",
+      "label": "not",
+      "score": 5,
+      "reasons": [
+        "tracking broken",
+        "GTM"
+      ]
+    },
+    {
+      "sid": 95,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/site-kit-url-changed-error-remains-after-reconnecting-2/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit URL changed error remains after reconnecting",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "GA4"
+      ]
+    },
+    {
+      "sid": 96,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/subject-site-kit-authentication-proxy-error-existing-site-url/",
+      "title": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Subject: Site Kit Authentication Proxy Error — Existing Site URL",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 97,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/compatibility-with-cookiebot-advanced-google-consent-mode-v2-g100-pings/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Compatibility with Cookiebot & Advanced Google Consent Mode v2 (G100 pings)",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "Consent Mode"
+      ]
+    },
+    {
+      "sid": 98,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/google-consent-mode-v2-warning-with-seopress-cookie-bar/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Google Consent Mode V2 warning with SEOPress Cookie Bar",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "GA4 + Consent Mode + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 99,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/re-cookieyes-pixelmysite-integration-questions/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Re: CookieYes & PixelMySite integration questions",
+      "label": "not",
+      "score": 2,
+      "reasons": [
+        "Meta Pixel/CAPI"
+      ]
+    },
+    {
+      "sid": 100,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/addtocart-logged-in-console-but-no-meta-pixel-network-request/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] AddToCart logged in console but no Meta Pixel network request",
+      "label": "lead",
+      "score": 4,
+      "reasons": [
+        "Consent Mode + Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 101,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/re-help-required-with-pixelyoursite-plugin/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Re: Help Required with PixelYourSite Plugin",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 102,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/help-with-medical-content-parameter-exclusions-feature/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Help with Medical Content Parameter Exclusions feature",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "Meta Pixel/CAPI",
+        "live business"
+      ]
+    },
+    {
+      "sid": 103,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/limit-conversions-api-to-purchase-event-only/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Limit Conversions API to Purchase Event Only",
+      "label": "not",
+      "score": 4,
+      "reasons": [
+        "Meta Pixel/CAPI + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 104,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/lots-of-error-message-and-technical-issues/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Lots of error message and technical issues",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 105,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/pixelyoursite-free-woocommerce-purchase-event-not-firing/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] PixelYourSite Free – WooCommerce Purchase event not firing",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "Meta Pixel/CAPI + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 106,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-event-fired-for-unpaid-pix-orders-and-multiple-times-per-order-woocomm/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Purchase event fired for unpaid Pix orders and multiple times per order (WooComm",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "Meta Pixel/CAPI + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 107,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/error-since-latest-update-3/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Error since latest update",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 108,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/cookie-pys_advanced_form_data/",
+      "title": "[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Cookie pys_advanced_form_data",
+      "label": "not",
+      "score": 0,
+      "reasons": []
+    },
+    {
+      "sid": 109,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/google-tag-gateway-with-woocommerce/",
+      "title": "[Google Analytics for WooCommerce] Google tag gateway with WooCommerce",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 110,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-events-reach-ga4-with-0-revenue-and-no-items/",
+      "title": "[Google Analytics for WooCommerce] Purchase events reach GA4 with 0 revenue and no items",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "GA4 + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 111,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-event-never-fires-on-order-received-page-all-payment-methods-ga4-re/",
+      "title": "[Google Analytics for WooCommerce] purchase event never fires on order-received page (all payment methods) – GA4 Re",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "GA4 + Consent Mode + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 112,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchase-event-value-should-exclude-tax-and-item-discount-calculation-is-bad/",
+      "title": "[Google Analytics for WooCommerce] purchase event value should exclude tax and item discount calculation is bad",
+      "label": "not",
+      "score": 4,
+      "reasons": [
+        "GA4 + Conversion tracking",
+        "live business"
+      ]
+    },
+    {
+      "sid": 113,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/wp-admin-events-shown-in-google-analytics/",
+      "title": "[Google Analytics for WooCommerce] WP-Admin events shown in Google Analytics",
+      "label": "lead",
+      "score": 4,
+      "reasons": [
+        "GA4 + GTM",
+        "live business"
+      ]
+    },
+    {
+      "sid": 114,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/purchases-are-not-getting-recorded-in-ga-from-26th-july-2026/",
+      "title": "[Google Analytics for WooCommerce] Purchases are not getting recorded in GA from 26th July 2026",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 115,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/events-are-not-shown-in-ga4/",
+      "title": "[Google Analytics for WooCommerce] Events are not shown in GA4",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "GA4 + GTM + Consent Mode",
+        "live business"
+      ]
+    },
+    {
+      "sid": 116,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/ardcoded-consent-default-interfering-with-advanced-consent-mode-gtm-cmp/",
+      "title": "[Google Analytics for WooCommerce] Hardcoded Consent Default Interfering with Advanced Consent Mode (GTM/CMP)",
+      "label": "lead",
+      "score": 7,
+      "reasons": [
+        "tracking broken",
+        "GA4 + GTM + Consent Mode",
+        "live business"
+      ]
+    },
+    {
+      "sid": 117,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/ga4-and-google-merchant-center-product-id-mismatch/",
+      "title": "[Google Analytics for WooCommerce] GA4 and Google Merchant Center product ID mismatch",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 118,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/sequential-order-number-for-woocommerce/",
+      "title": "[Google Analytics for WooCommerce] Sequential Order Number for WooCommerce",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 119,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/set-up-97/",
+      "title": "[Google Analytics for WooCommerce] Set Up",
+      "label": "not",
+      "score": 3,
+      "reasons": [
+        "GA4",
+        "live business"
+      ]
+    },
+    {
+      "sid": 120,
+      "source": "wordpress.org",
+      "url": "https://wordpress.org/support/topic/all-events-show-wrong-product_id-sku-vs-woo-post-id/",
+      "title": "[Google Analytics for WooCommerce] All events show wrong product_id (SKU vs Woo Post ID)",
+      "label": "lead",
+      "score": 6,
+      "reasons": [
+        "tracking broken",
+        "GA4",
+        "live business"
+      ]
+    }
+  ]
+}

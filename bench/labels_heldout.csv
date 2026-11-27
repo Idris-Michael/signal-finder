@@ -1,0 +1,71 @@
+sid,source,url,title,label
+1000,hackernews,https://news.ycombinator.com/item?id=50657490,Sara – A financial workspace with persistent context across AI models,not
+1001,hackernews,https://news.ycombinator.com/item?id=50657255,"Keep Claude Code's prompt cache warm over lunch, if your breaks pay",not
+1002,hackernews,https://news.ycombinator.com/item?id=50656728,US proposes 10% tariff on Brazilian aircraft in new Section 301 action,not
+1003,hackernews,https://news.ycombinator.com/item?id=50656688,Show HN: Neui – Go web apps with a built-in AI agent,not
+1004,hackernews,https://news.ycombinator.com/item?id=50656009,Top Color Palettes for Your Posts – Curated Editorial Hex Codes,not
+1005,hackernews,https://news.ycombinator.com/item?id=50655868,Show HN: I wrote an entire Vim manual over 4 years,not
+1006,hackernews,https://news.ycombinator.com/item?id=50654562,Show HN: 44% chance of a catastrophe that kills over 10% of humanity by 2100,not
+1007,hackernews,https://news.ycombinator.com/item?id=50644329,Ask HN: Where is the merit in AI-era?,not
+1008,hackernews,https://news.ycombinator.com/item?id=50643531,Meta insiders say AI content moderation struggles with nuance and appeals,not
+1009,hackernews,https://news.ycombinator.com/item?id=50634426,Launch HN: Versine (YC F26) – MCP to send and receive money,not
+1010,wordpress.org,https://wordpress.org/support/topic/paypal-express-purchase-event/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] PayPal express purchase event,lead
+1011,wordpress.org,https://wordpress.org/support/topic/add_to_cart-pushed-by-gtm4wp-but-lost-during-product-page-navigation/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] add_to_cart pushed by GTM4WP but lost during product page navigation,lead
+1012,wordpress.org,https://wordpress.org/support/topic/critical-error-on-woocommerce-my-account-page-bug/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Critical error on WooCommerce My Account page (bug),not
+1013,wordpress.org,https://wordpress.org/support/topic/defer-js-and-tag-update-for-new-version/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Defer JS and Tag update for new version,not
+1014,wordpress.org,https://wordpress.org/support/topic/add_to_cart-remove_from_cart-never-fire-on-sites-using-the-interactivity-api/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] add_to_cart / remove_from_cart never fire on sites using the Interactivity API (,lead
+1015,wordpress.org,https://wordpress.org/support/topic/how-to-get-support-for-gtm4wp-2026/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] How to get support for GTM4WP (2026),not
+1016,wordpress.org,https://wordpress.org/support/topic/gtm4wp-causes-woocommerce-cart-page-to-not-fully-load/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] GTM4WP causes WooCommerce cart page to not fully load,not
+1017,wordpress.org,https://wordpress.org/support/topic/begin_checkout-missing-on-block-checkout-2-0-0/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] begin_checkout missing on block checkout (2.0.0),lead
+1018,wordpress.org,https://wordpress.org/support/topic/after-upgrading-to-version-2-0-0-one-of-the-sites-has-blank-gtm4wp-admin-page/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] After upgrading to version 2.0.0 one of the sites has blank GTM4WP admin page.,not
+1019,wordpress.org,https://wordpress.org/support/topic/a-lot-of-unassgined-traffic-in-my-report/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] A lot of unassgined traffic in my Report,lead
+1020,wordpress.org,https://wordpress.org/support/topic/compatible-with-gtag-js-code-snippet/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] Compatible with gtag/js code snippet?,not
+1021,wordpress.org,https://wordpress.org/support/topic/select_item-event-overriding-button-on-product-archive/,[GTM4WP - A Google Tag Manager (GTM) plugin for WordPress] select_item event overriding button on product archive,not
+1022,wordpress.org,https://wordpress.org/support/topic/instagram-account-blocked-red-prohibition-icon-in-connection-wizard-hidden-l/,[Meta for WooCommerce] Instagram account blocked (red prohibition icon) in connection wizard – hidden l,not
+1023,wordpress.org,https://wordpress.org/support/topic/deduplication-error-help-needed/,[Meta for WooCommerce] deduplication error help needed,lead
+1024,wordpress.org,https://wordpress.org/support/topic/_fbp-cookie-set-server-side-before-consent-not-respecting-wp-consent-api/,[Meta for WooCommerce] _fbp cookie set server-side before consent – not respecting WP Consent API,lead
+1025,wordpress.org,https://wordpress.org/support/topic/server-crashes-during-product-sync-catalog-generation-10k-products/,[Meta for WooCommerce] Server crashes during product sync / catalog generation (10k+ products),not
+1026,wordpress.org,https://wordpress.org/support/topic/meta-for-woocommerce-cannot-connect-the-correct-pixel-to-my-existing-catalog-d/,[Meta for WooCommerce] Meta for WooCommerce – Cannot connect the correct Pixel to my existing catalog d,not
+1027,wordpress.org,https://wordpress.org/support/topic/meta-for-woocomerce-crash/,[Meta for WooCommerce] META FOR WOOCOMERCE – CRASH,not
+1028,wordpress.org,https://wordpress.org/support/topic/purchase-events-counted-twice-pixel-and-conversions-api-not-deduplicated-3-7/,[Meta for WooCommerce] Purchase events counted twice – Pixel and Conversions API not deduplicated (3.7.,lead
+1029,wordpress.org,https://wordpress.org/support/topic/title-products-incorrectly-exported-as-hidden-in-catalog-csv-despite-sync-and/,[Meta for WooCommerce] Title: Products incorrectly exported as hidden in catalog CSV despite “Sync and,not
+1030,wordpress.org,https://wordpress.org/support/topic/meta-for-woocommerce-3-7-8-missing-connection-settings-and-access-token/,[Meta for WooCommerce] Meta for WooCommerce 3.7.8 – Missing connection settings and access token,not
+1031,wordpress.org,https://wordpress.org/support/topic/catalog-products-forced-to-visibility-hidden/,[Meta for WooCommerce] Catalog products forced to visibility = “hidden”,not
+1032,wordpress.org,https://wordpress.org/support/topic/meta-for-woocommerce-3-7-8-one-facebook-page-is-greyed-out-during-setup-and-acc/,[Meta for WooCommerce] Meta for WooCommerce 3.7.8: One Facebook Page is greyed out during setup and acc,not
+1033,wordpress.org,https://wordpress.org/support/topic/meta-for-woocommerce-sets-_fbp-cookie-before-consent-webtoffee-gdpr-cookie-con/,[Meta for WooCommerce] Meta for WooCommerce sets _fbp cookie before consent – WebToffee GDPR Cookie Con,lead
+1034,wordpress.org,https://wordpress.org/support/topic/site-kit-encountered-an-error-147/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit encountered an error",not
+1035,wordpress.org,https://wordpress.org/support/topic/site-kit-email-reporting-does-not-send-reports-on-multiple-wordpress-sites/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit Email Reporting does not send reports on multiple WordPress sites",not
+1036,wordpress.org,https://wordpress.org/support/topic/known-issue-data-errors-in-analytics/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Known issue: Data errors in Analytics",not
+1037,wordpress.org,https://wordpress.org/support/topic/analytics-ga4-reporting-intermittently-returns-502-504-php-fpm-slow-traces-sho/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Analytics GA4 reporting intermittently returns 502/504 — PHP-FPM slow traces sho",not
+1038,wordpress.org,https://wordpress.org/support/topic/502-thats-an-error-the-server-encountered-a-temporary-error/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] 502. That’s an error. The server encountered a temporary error",not
+1039,wordpress.org,https://wordpress.org/support/topic/persistent-ga4-api-concurrent-requests-quota-error-in-site-kit-dashboard/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Persistent GA4 API concurrent requests quota error in Site Kit dashboard",not
+1040,wordpress.org,https://wordpress.org/support/topic/woocommerce-purchase-event-not-recorded-in-ga4-site-kit-1-191-0/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] WooCommerce purchase event not recorded in GA4 – Site Kit 1.191.0",lead
+1041,wordpress.org,https://wordpress.org/support/topic/measurement-phpidgtm-xxxxxxxx-being-truncated/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] measurement.php?id=GTM-XXXXXXXX being truncated",lead
+1042,wordpress.org,https://wordpress.org/support/topic/site-kit-1-191-0-cant-get-the-user-id-token-error/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Site Kit 1.191.0 – Can’t get the user ID / token error",not
+1043,wordpress.org,https://wordpress.org/support/topic/php-mcpadapter-deprecated-error-after-elementor-4-4-0/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] PHP (McpAdapter deprecated error) after Elementor 4.4.0",not
+1044,wordpress.org,https://wordpress.org/support/topic/cannot-reconnect-site-kit-after-domain-change-duplicate-url-error/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Cannot reconnect Site Kit after domain change — duplicate URL error",not
+1045,wordpress.org,https://wordpress.org/support/topic/google-tag-manager-container-not-appearing-in-site-kit/,"[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Google Tag Manager container not appearing in Site Kit",not
+1046,wordpress.org,https://wordpress.org/support/topic/fatal-error-4995/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Fatal error,not
+1047,wordpress.org,https://wordpress.org/support/topic/real-time-js-initialization-after-server-side-blocking/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Real-time JS initialization after server-side blocking,not
+1048,wordpress.org,https://wordpress.org/support/topic/no-external-id-sent-to-meta-pbid-cookie-never-created-11-2-3/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] No External ID sent to Meta – pbid cookie never created (11.2.3),lead
+1049,wordpress.org,https://wordpress.org/support/topic/pixelyoursite-starts-php-sessions-for-every-anonymous-visitor-preventing-fastcg/,"[PixelYourSite - Your smart PIXEL (TAG) & API Manager] PixelYourSite starts PHP sessions for every anonymous visitor, preventing FastCG",not
+1050,wordpress.org,https://wordpress.org/support/topic/external_id-issue/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] “external_id” Issue,not
+1051,wordpress.org,https://wordpress.org/support/topic/after-last-update-google-analytics-no-work/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] After last update google analytics no work,not
+1052,wordpress.org,https://wordpress.org/support/topic/no-google-analytics-data-after-update-to-11-2-1/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] No Google Analytics data after update to 11.2.1,not
+1053,wordpress.org,https://wordpress.org/support/topic/fackebook-advanced-matching-html-cache-personal-data-leak/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Facebook Advanced Matching + HTML Cache: personal data leak,not
+1054,wordpress.org,https://wordpress.org/support/topic/mixed-content-51/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Mixed content,not
+1055,wordpress.org,https://wordpress.org/support/topic/uncaught-typeerror-100/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Uncaught TypeError,not
+1056,wordpress.org,https://wordpress.org/support/topic/most-recent-conversions-dont-have-shopping-cart-data/,[PixelYourSite - Your smart PIXEL (TAG) & API Manager] Most recent conversions don’t have shopping cart data,lead
+1057,wordpress.org,https://wordpress.org/support/topic/when-gtm-integration-is-enabled-purchase-events-only-push-ecommerce-value-into/,"[PixelYourSite - Your smart PIXEL (TAG) & API Manager] When GTM integration is enabled, purchase events only push ecommerce: value into",not
+1058,wordpress.org,https://wordpress.org/support/topic/checkout-journey-does-not-work-does-this-plugin-fire-add_shipping_info/,[Google Analytics for WooCommerce] Checkout Journey does not work – does this plugin fire add_shipping_info ?,lead
+1059,wordpress.org,https://wordpress.org/support/topic/purchase-event-not-shown-in-ga/,[Google Analytics for WooCommerce] Purchase event not shown in GA,lead
+1060,wordpress.org,https://wordpress.org/support/topic/no-se-estan-midiendo-las-compras/,[Google Analytics for WooCommerce] No se están midiendo las compras,lead
+1061,wordpress.org,https://wordpress.org/support/topic/ga4-telling-us-tag-not-placed-correctly/,[Google Analytics for WooCommerce] GA4 telling us Tag not placed correctly,not
+1062,wordpress.org,https://wordpress.org/support/topic/event-dont-appear-on-ga/,[Google Analytics for WooCommerce] Event don’t appear on GA,lead
+1063,wordpress.org,https://wordpress.org/support/topic/issue-with-search-console-verification-via-google-analytics/,[Google Analytics for WooCommerce] Issue with Search Console verification via Google Analytics,not
+1064,wordpress.org,https://wordpress.org/support/topic/google-analytics-for-woocommerce-requires-woocommerce-version-10-0-or-higher/,[Google Analytics for WooCommerce] Google Analytics for WooCommerce requires WooCommerce version 10.0 or higher,not
+1065,wordpress.org,https://wordpress.org/support/topic/not-all-purchases-are-recorded-on-ga/,[Google Analytics for WooCommerce] Not all purchases are recorded in GA,lead
+1066,wordpress.org,https://wordpress.org/support/topic/php-8-3-5/,[Google Analytics for WooCommerce] PHP 8.3,not
+1067,wordpress.org,https://wordpress.org/support/topic/add-to-cart-event-not-fire/,[Google Analytics for WooCommerce] Add to Cart event not fire,lead
+1068,wordpress.org,https://wordpress.org/support/topic/conversions-are-not-being-recorded/,[Google Analytics for WooCommerce] Conversions are not being recorded,lead
+1069,wordpress.org,https://wordpress.org/support/topic/ga4-revenue-and-conversion-tracking-not-working/,[Google Analytics for WooCommerce] GA4 Revenue and Conversion Tracking Not Working,lead
