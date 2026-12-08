@@ -1,5 +1,9 @@
 # signal-finder
 
+![Ecosystem: Antigravity / Studio](https://img.shields.io/badge/ecosystem-Antigravity%20%2F%20Studio-4285F4)
+
+> **Sandbox mode:** No. It reads live public pages, with no logins and no model calls.
+
 Finds public threads where a business's tracking is broken and someone might pay to fix it.
 
 It reads the Shopify Community, WordPress.org support forums for the main GA4, GTM and Meta
